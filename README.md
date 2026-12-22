@@ -8,7 +8,7 @@ A MATLAB/Simulink model of a multi-node Low-Voltage DC (LVDC) microgrid designed
 - **DC Bus:** 50 V nominal distribution bus.
 - **PV Generation:** 300 W PV array ($V_{oc} = 37\text{ V}$, $I_{sc} = 10.5\text{ A}$) interfaced via a 20 kHz boost converter with an Incremental Conductance (`MPPT_IncCond`) MATLAB Function controller.
 - **Energy Storage:** 36 V / 120 Ah Lead-Acid battery connected through a bidirectional buck-boost converter with PI voltage regulation ($V_{ref} = 50\text{ V}$).
-- **Distribution Network:** Segmented feeder lines ($R_{AB}, R_{AC}, R_{AE}, R_{CD}, R_{CF} = 0.5\ \Omega$) feeding four $50\ \Omega$ resistive loads ($R_{L1}$–$R_{L4}$) with Ideal Switch breakers (`S1`–`S8`) and local voltage/current measurements.
+- **Distribution Network:** Segmented feeder lines ($R_{AB}, R_{AC}, R_{AE}, R_{CD}, R_{CF} = 0.5\ \Omega$) feeding four $50\ \Omega$ resistive loads with Ideal Switch breakers (`S1`–`S8`) and local voltage/current measurements.
 
 ## Protection Scheme
 - **Relays:** Four discrete relay subsystems (`Relay_S1`, `Relay_S3`, `Relay_S5`, `Relay_S7`) sampled at $1\ \mu\text{s}$.
